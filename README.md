@@ -23,8 +23,19 @@ else {
 }
 ```
 
-PythonCB keeps Python's runtime and ecosystem. A `.pyb` file is translated into
-ordinary `.py`, which is then handled by CPython.
+You can translate a pythonCB source code (.pyb) into a normal python source code with:
+
+```
+python pythoncb.py myprogram.pyb
+```
+
+You can also translate a regular python source code into a pythonCB source code with:
+
+```
+python pythoncb.py --reverse myprogram.py
+```
+
+This will generate a myprogram.pyb
 
 > **Project status:** experimental / early-stage, version 0.3.0.
 
